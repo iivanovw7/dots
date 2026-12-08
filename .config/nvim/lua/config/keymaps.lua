@@ -169,6 +169,18 @@ end, {
   desc = "Remove chosen HTML attribute",
 })
 
+vim.keymap.set("n", "<leader>nrr", function()
+  vim.api.nvim_put({ vim.fn.expand("%") }, "c", true, true)
+end, {
+  desc = "Insert current buffer path",
+})
+
+vim.keymap.set("n", "<leader>nrb", function()
+  vim.fn.setreg("+", vim.fn.expand("%"))
+end, {
+  desc = "Copy buffer path",
+})
+
 vim.keymap.set("n", "<leader>nsn", function()
   require("telescope").extensions.luasnip.luasnip({})
 end, { desc = "Search Snippets" })
