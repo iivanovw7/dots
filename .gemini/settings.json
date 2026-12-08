@@ -1,0 +1,51 @@
+{
+  "model": {
+    "name": "gemini-2.5-flash"
+  },
+  "mcp": {
+    "allowed": [
+      "playwright",
+      "git",
+      "context7",
+      "github"
+    ]
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest",
+        "--executable-path=/usr/bin/chromium"
+      ]
+    },
+    "context7": {
+      "httpUrl": "https://mcp.context7.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONTEXT7_API_KEY}"
+      }
+    },
+    "github": {
+      "httpUrl": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      }
+    },
+    "git": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-git"
+      ]
+    }
+  },
+  "security": {
+    "auth": {
+      "selectedType": "gemini-api-key"
+    }
+  },
+  "policyPaths": [
+    "/home/iivanovw7/.gemini/policies/security.toml"
+  ],
+  "general": {
+    "retryFetchErrors": true
+  }
+}
