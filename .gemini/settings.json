@@ -42,9 +42,6 @@
       "selectedType": "gemini-api-key"
     }
   },
-  "policyPaths": [
-    "/home/iivanovw7/.gemini/policies/security.toml"
-  ],
   "general": {
     "retryFetchErrors": true
   }
