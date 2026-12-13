@@ -17,6 +17,8 @@ return {
         "shfmt",
         "codelldb",
         "biome",
+        "oxlint",
+        "oxfmt",
       })
       if diagnostics == "bacon-ls" then
         vim.list_extend(opts.ensure_installed, { "bacon" })
@@ -73,10 +75,10 @@ return {
         --     enable = false,
         --   },
         -- },
-        eslint = {
-          on_attach = function(client)
-            client.server_capabilities.documentFormattingProvider = true
-          end,
+        oxlint = {
+          settings = {
+            fixKind = "safe_fix", -- extra default is "all"
+          },
         },
         ts_ls = {
           on_attach = function(client)
@@ -212,6 +214,28 @@ return {
             },
           },
         },
+      },
+      setup = {
+        oxlint = function()
+          LazyVim.format.register({
+            name = "oxlint: fix all",
+            primary = false,
+            priority = 200,
+            sources = function(buf)
+              return #vim.lsp.get_clients({ bufnr = buf, name = "oxlint" }) > 0 and { "oxlint" } or {}
+            end,
+            format = function(buf)
+              local client = vim.lsp.get_clients({ bufnr = buf, name = "oxlint" })[1]
+              if client then
+                -- sync, so the fixes land before the buffer is written
+                client:request_sync("workspace/executeCommand", {
+                  command = "oxc.fixAll",
+                  arguments = { { uri = vim.uri_from_bufnr(buf) } },
+                }, 3000, buf)
+              end
+            end,
+          })
+        end,
       },
     },
   },

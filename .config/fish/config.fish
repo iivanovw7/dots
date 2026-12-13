@@ -121,6 +121,7 @@ end
 
 # NVM
 function check_nvm --on-variable PWD --description 'Do nvm stuff'
+    status is-interactive; or return
     status --is-command-substitution; and return
 
     if test -f .nvmrc; and test -r .nvmrc
@@ -177,11 +178,11 @@ end
 
 if status is-interactive
     # Commands to run in interactive sessions can go here
+    set -q fish_most_recent_dir && [ -d "$fish_most_recent_dir" ] && cd "$fish_most_recent_dir"
 end
 
-set -q fish_most_recent_dir && [ -d "$fish_most_recent_dir" ] && cd "$fish_most_recent_dir"
-
 function save_dir --on-variable PWD
+    status is-interactive; or return
     set -U fish_most_recent_dir $PWD
 end
 

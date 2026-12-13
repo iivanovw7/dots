@@ -10,7 +10,6 @@ return {
       optional = true,
       opts = {},
       version = not vim.g.lazyvim_blink_main and "*",
-      build = "make install_jsregexp" or nil,
     },
   },
 }

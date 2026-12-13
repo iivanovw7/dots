@@ -1,4 +1,5 @@
 function check_directory_for_new_repository
+    status is-interactive; or return
     set current_repository (git rev-parse --show-toplevel 2> /dev/null)
     if [ "$current_repository" ] && [ "$current_repository" != "$last_repository" ]
         onefetch
