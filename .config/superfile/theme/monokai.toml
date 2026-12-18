@@ -1,19 +1,8 @@
 ##############################################
 #                                            #
-#                Monokai Theme               #
+#        Monokai Pro Spectrum Theme          #
 #                                            #
 ##############################################
-
-# This theme was created by: https://github.com/CommandJoo ! Thank you <3
-
-# This contains the theme config file for superfile! For more details see:
-# https://superfile.dev/configure/custom-theme/
-
-###############################################################################
-#                           Code Syntax Highlighting                          #
-###############################################################################
-
-# Find one you like at: https://github.com/alecthomas/chroma/blob/master/styles.
 
 code_syntax_highlight = "monokai"
 
@@ -22,55 +11,55 @@ code_syntax_highlight = "monokai"
 ###############################################################################
 
 #-- Full Screen
-full_screen_fg = "#f8f8f2"
-full_screen_bg = "#272822"
+full_screen_fg = "#F7F1FF"
+full_screen_bg = "#222222"
 
 #-- Gradient
-# Note: This currently only supports two colors.
-gradient_color = ["#66d9ef", "#ae81ff"]
+gradient_color = ["#89DDFF", "#C792EA"]
+directory_icon_color = ""
 
 #-- File Panel
-file_panel_fg = "#f8f8f2"
-file_panel_bg = "#272822"
-file_panel_border = "#75715e"
-file_panel_border_active = "#66d9ef"
-file_panel_top_directory_icon = "#e6db74"
-file_panel_top_path = "#e6db74"
-file_panel_item_selected_fg = "#66d9ef"
-file_panel_item_selected_bg = "#2e2e2e"
+file_panel_fg = "#F7F1FF"
+file_panel_bg = "#222222"
+file_panel_border = "#5B595C"
+file_panel_border_active = "#FFE66D"
+file_panel_top_directory_icon = "#FFE66D"
+file_panel_top_path = "#FFE66D"
+file_panel_item_selected_fg = "#FFE66D"
+file_panel_item_selected_bg = "#333333"
 
 #-- Footer
-footer_fg = "#f8f8f2"
-footer_bg = "#272822"
-footer_border = "#75715e"
-footer_border_active = "#a9dc76"
+footer_fg = "#F7F1FF"
+footer_bg = "#222222"
+footer_border = "#5B595C"
+footer_border_active = "#C3E88D"
 
 #-- Sidebar
-sidebar_fg = "#f8f8f2"
-sidebar_bg = "#272822"
-sidebar_title = "#66d9ef"
-sidebar_border = "#75715e"
-sidebar_border_active = "#f92672"
-sidebar_item_selected_fg = "#66d9ef"
-sidebar_item_selected_bg = "#272822"
-sidebar_divider = "#75715e"
+sidebar_fg = "#F7F1FF"
+sidebar_bg = "#222222"
+sidebar_title = "#89DDFF"
+sidebar_border = "#5B595C"
+sidebar_border_active = "#FF5370"
+sidebar_item_selected_fg = "#89DDFF"
+sidebar_item_selected_bg = "#222222"
+sidebar_divider = "#5B595C"
 
 #-- Modals
-modal_fg = "#f8f8f2"
-modal_bg = "#272822"
-modal_border_active = "#66d9ef"
-modal_cancel_fg = "#75715e"
-modal_cancel_bg = "#f92672"
-modal_confirm_fg = "#75715e"
-modal_confirm_bg = "#66d9ef"
+modal_fg = "#F7F1FF"
+modal_bg = "#222222"
+modal_border_active = "#89DDFF"
+modal_cancel_fg = "#5B595C"
+modal_cancel_bg = "#FF5370"
+modal_confirm_fg = "#5B595C"
+modal_confirm_bg = "#89DDFF"
 
 #-- Help Menu
-help_menu_hotkey = "#66d9ef"
-help_menu_title = "#ae81ff"
+help_menu_hotkey = "#89DDFF"
+help_menu_title = "#C792EA"
 
 #-- Special
-cursor = "#66d9ef"
-correct = "#a6e22e"
-error = "#f92672"
-hint = "#66d9ef"
-cancel = "#e6db74"
+cursor = "#89DDFF"
+correct = "#C3E88D"
+error = "#FF5370"
+hint = "#89DDFF"
+cancel = "#FFE66D"

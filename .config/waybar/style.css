@@ -1,22 +1,22 @@
-@define-color background #2D2A2E;
-/* Machine Dark */
+@define-color background #222222;
+/* Spectrum Dark */
 @define-color second-background #b0b0b0;
 /* Selection Gray */
-@define-color text #FCFCFA;
+@define-color text #F7F1FF;
 /* Off-white */
 @define-color borders #5B595C;
 /* Subtle gray border */
-@define-color focused #FFD866;
+@define-color focused #FFE66D;
 /* Monokai Yellow */
-@define-color focused2 #A9DC76;
+@define-color focused2 #C3E88D;
 /* Monokai Green */
-@define-color color1 #78DCE8;
+@define-color color1 #89DDFF;
 /* Monokai Cyan */
-@define-color color2 #AB9DF2;
+@define-color color2 #C792EA;
 /* Monokai Purple */
-@define-color color3 #FF6188;
+@define-color color3 #FF5370;
 /* Monokai Pink (Red) */
-@define-color color4 #FC9867;
+@define-color color4 #F78C6C;
 /* Monokai Orange */
 @define-color urgent #FF6188;
 /* Monokai Pink */

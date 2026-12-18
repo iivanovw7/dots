@@ -98,13 +98,13 @@ env = WLC_REPEAT_RATE,50
 # Refer to https://wiki.hypr.land/Configuring/Variables/
 
 
-$bg      = rgba(2d2a2eff)
-$bg_alt  = rgba(403e41ff)
-$fg      = rgba(fcfcfaff)
-$yellow  = rgba(ffd866ee)
-$pink    = rgba(ff6188ee)
-$green   = rgba(a9dc76ee)
-$purple  = rgba(ab9df2ee)
+$bg      = rgba(222222ff)
+$bg_alt  = rgba(333333ff)
+$fg      = rgba(F7F1FFff)
+$yellow  = rgba(FFE66Dee)
+$pink    = rgba(FF5370ee)
+$green   = rgba(C3E88Dee)
+$purple  = rgba(C792EAee)
 $gray    = rgba(5b595cff)
 
 # https://wiki.hypr.land/Configuring/Variables/#general

@@ -52,13 +52,13 @@ hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 hl.env("WLC_REPEAT_RATE", "50")
 
 -- Palette
-local bg = "rgba(2d2a2eff)"
-local bg_alt = "rgba(403e41ff)"
-local fg = "rgba(fcfcfaff)"
-local yellow = "rgba(ffd866ee)"
-local pink = "rgba(ff6188ee)"
-local green = "rgba(a9dc76ee)"
-local purple = "rgba(ab9df2ee)"
+local bg = "rgba(222222ff)"
+local bg_alt = "rgba(333333ff)"
+local fg = "rgba(F7F1FFff)"
+local yellow = "rgba(FFE66Dee)"
+local pink = "rgba(FF5370ee)"
+local green = "rgba(C3E88Dee)"
+local purple = "rgba(C792EAee)"
 local gray = "rgba(5b595cff)"
 
 hl.config({

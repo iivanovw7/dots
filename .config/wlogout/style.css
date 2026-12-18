@@ -4,14 +4,14 @@
 }
 
 window {
-    background-color: rgba(45, 42, 46, 0.85); /* Monokai Charcoal Transparent */
+    background-color: rgba(34, 34, 34, 0.85); /* Monokai Spectrum Transparent */
 }
 
 button {
     border-radius: 20px;
-    border: 3px solid #403e41;
-    background-color: #343136;
-    color: #fcfcfa; /* Off-white icons */
+    border: 3px solid #333333;
+    background-color: #2a2a2a;
+    color: #F7F1FF; /* Off-white icons */
     font-family: "JetBrainsMono Nerd Font";
     font-size: 80px;
     margin: 20px;
@@ -20,24 +20,21 @@ button {
 
 /* Hover Effects */
 button#lock:hover {
-    border-color: #ffd866; /* Yellow */
-    color: #ffd866;
+    border-color: #FFE66D; /* Yellow */
+    color: #FFE66D;
 }
 
 button#logout:hover {
-    border-color: #ab9df2; /* Lavender */
-    color: #ab9df2;
+    border-color: #C792EA; /* Purple */
+    color: #C792EA;
 }
 
 button#shutdown:hover {
-    border-color: #ff6188; /* Pink */
-    color: #ff6188;
+    border-color: #FF5370; /* Red */
+    color: #FF5370;
 }
 
 button#reboot:hover {
-    border-color: #a9dc76; /* Green */
-    color: #a9dc76;
+    border-color: #C3E88D; /* Green */
+    color: #C3E88D;
 }
-
-/* Add a small label under the icon using font-size tricks if needed, 
-   but for a clean modern look, the big icons usually suffice. */

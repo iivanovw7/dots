@@ -1,7 +1,7 @@
 font=JetBrainsMono Nerd Font 11
-background-color=#2d2a2e
-text-color=#fcfcfa
-border-color=#ffd866
+background-color=#222222
+text-color=#F7F1FF
+border-color=#FFE66D
 border-size=1
 border-radius=0
 default-timeout=5000
@@ -12,19 +12,19 @@ height=300
 layer=overlay
 
 [urgency=low]
-border-color=#a9dc76
+border-color=#C3E88D
 default-timeout=2000
 
 [urgency=high]
-border-color=#ff6188
-text-color=#ff6188
+border-color=#FF5370
+text-color=#FF5370
 default-timeout=0
 
 [category=ws-notify]
 anchor=center
-background-color=#2d2a2e
-text-color=#a9dc76
-border-color=#a9dc76
+background-color=#222222
+text-color=#C3E88D
+border-color=#C3E88D
 border-size=4
 width=240
 height=180
@@ -33,5 +33,5 @@ text-alignment=center
 default-timeout=800
 
 [category=audio-switch]
-border-color=#ffd866
+border-color=#FFE66D
 background-color=#1d1e19
