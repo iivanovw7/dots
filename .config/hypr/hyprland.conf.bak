@@ -18,7 +18,7 @@ monitor = $laptop, 1920x1080, 0x0, 1
 
 # Set programs that you use
 $terminal = ghostty
-$fileManager = thunar
+$fileManager = luciole
 $menu = hyprlauncher
 
 #################

@@ -1,5 +1,5 @@
 SUPER+RETURN -- Open terminal	ghostty
-SUPER+E -- Open file manager	thunar
+SUPER+E -- Open file manager	luciole
 SUPER+V -- Toggle floating window	
 SUPER+R -- Reload Waybar	pkill -SIGUSR2 waybar
 SUPER+P -- Toggle pseudo-tiling	

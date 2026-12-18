@@ -2,7 +2,7 @@ local HOME = os.getenv("HOME") or ""
 
 -- Programs
 local terminal = "ghostty"
-local fileManager = "thunar"
+local fileManager = "luciole"
 local menu = "hyprlauncher"
 
 -- Monitors
