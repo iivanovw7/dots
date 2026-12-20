@@ -1,0 +1,43 @@
+#!/bin/bash
+# Robust Assuan protocol pinentry wrapper using fuzzel
+
+title="Password Required"
+desc=""
+prompt="Passphrase:"
+
+echo "OK Pleased to meet you"
+
+while read -r line; do
+    cmd="${line%% *}"
+    args="${line#* }"
+    case "$cmd" in
+        BYE)
+            echo "OK"
+            exit 0
+            ;;
+        SETTITLE)
+            title="$args"
+            echo "OK"
+            ;;
+        SETDESC)
+            desc=$(echo -e "$args" | sed 's/%0A/\n/g; s/+/ /g')
+            echo "OK"
+            ;;
+        SETPROMPT)
+            prompt="$args"
+            echo "OK"
+            ;;
+        GETPIN)
+            pass_input=$(fuzzel --dmenu --password --prompt "${prompt%:}: " --width 40 --lines 0 2>/dev/null)
+            if [ -n "$pass_input" ]; then
+                echo "D $pass_input"
+                echo "OK"
+            else
+                echo "ERR 83886179 Operation cancelled <Pinentry>"
+            fi
+            ;;
+        *)
+            echo "OK"
+            ;;
+    esac
+done
