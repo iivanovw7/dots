@@ -1,4 +1,4 @@
-gtk-theme-name = "Dracula"
+gtk-theme-name = "Adwaita"
 gtk-font-name = "Cantarell 11"
 gtk-icon-theme-name = "Reversal-black-dark"
-gtk-cursor-theme-name = "Capitaine"
+gtk-cursor-theme-name = capitaine-cursors-light

@@ -38,7 +38,8 @@ hl.config({
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-hl.env("XCURSOR_THEME", "Capitaine Cursors - White")
+hl.env("XCURSOR_THEME", "capitaine-cursors-light")
+hl.env("HYPRCURSOR_THEME", "capitaine-cursors-light")
 hl.env("GTK_THEME", "monokai-gtk")
 hl.env("GDK_BACKEND", "wayland,x11")
 hl.env("MOZ_ENABLE_WAYLAND", "1")
@@ -431,9 +432,9 @@ end
 -- Startup applications and services
 hl.on("hyprland.start", function()
 	hl.exec_cmd(
-		"dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE"
+		"dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE XCURSOR_THEME XCURSOR_SIZE"
 	)
-	hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE")
+	hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP HYPRLAND_INSTANCE_SIGNATURE XCURSOR_THEME XCURSOR_SIZE")
 	hl.exec_cmd("pkill swaybg; swaybg -m fill -i " .. HOME .. "/Backgrounds/desktop.png >/dev/null 2>&1 &")
 	hl.exec_cmd("wl-clip-persist --clipboard regular")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
@@ -445,9 +446,11 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("xrdb -merge ~/.Xresources")
 	hl.exec_cmd("systemctl --user start hyprpolkitagent")
 	hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'")
-	hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-theme 'Dracula'")
-	hl.exec_cmd("gsettings set org.gnome.desktop.interface icon-theme 'Dracula'")
-	hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'Capitaine Cursors - White'")
+	hl.exec_cmd("gsettings set org.gnome.desktop.interface gtk-theme 'Adwaita'")
+	hl.exec_cmd("gsettings set org.gnome.desktop.interface icon-theme 'Adwaita'")
+	hl.exec_cmd("gsettings set org.gnome.desktop.interface cursor-theme 'capitaine-cursors-light'")
+	hl.exec_cmd("insync start")
+	hl.exec_cmd("blueman-applet")
 end)
 
 -- Load optional generated monitor rules last.
@@ -487,5 +490,14 @@ do
 	end
 end
 
+do
+	local path = os.getenv("HOME") .. "/.config/hypr/hyprmoncfg-monitors.lua"
+	local file = io.open(path, "r")
+	if file then
+		file:close()
+		dofile(path)
+	end
+end
+
 -- Added by hyprmoncfg: its generated monitor rules load last, so nothing before this can override the applied layout.
-do local path = os.getenv("HOME") .. "/.config/hypr/hyprmoncfg-monitors.lua"; local file = io.open(path, "r"); if file then file:close(); dofile(path) end end
+do local path = (os.getenv("XDG_CONFIG_HOME") or os.getenv("HOME") .. "/.config") .. "/hypr/hyprmoncfg-monitors.lua"; local file = io.open(path, "r"); if file then file:close(); dofile(path) end end
